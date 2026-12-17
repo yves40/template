@@ -23,7 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
-shell
-*.local
-*.remote
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+# Uncomment on your project 
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+#shell
+#*.local
+#*.remote
 

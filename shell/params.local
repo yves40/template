@@ -1,0 +1,19 @@
+alias ll='ls -l'
+alias lal='ls -al'
+alias lrtl='ls -rtl'
+alias hh='history | grep -i'
+
+alias ssh='ssh -x'
+
+# local
+export LOCALWEBDIR=$HOME/template
+export LOCALBACKUPDIR=$HOME/backups
+export LOCALTRACE=/tmp/deployment.log
+# remote 
+export REMOTESHELLUSER=secretuser
+export REMOTESHELLPASSWORD="secretpassword"
+export REMOTEHOST=mycloud.fr
+
+export REMOTEPROD=$HOME/yourproject
+export DATESIGNATURE=`date +"%Y-%m-%d"`
+
