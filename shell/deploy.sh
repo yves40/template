@@ -95,8 +95,8 @@ deployFull() {
   tar tvf $DATESIGNATURE-deploy.zip
   scp $DATESIGNATURE-deploy.zip $REMOTESHELLUSER@$REMOTEHOST:$REMOTEPROD/$DATESIGNATURE-deploy.zip
   ssh -x "$REMOTESHELLUSER@$REMOTEHOST" <<-EOF
-    ls -l ~/BAB/baboulebook/*.zip
-    cd ~/BAB/baboulebook
+    ls -l ~/YOURPROJECT/template/*.zip
+    cd ~/YOURPROJECT/template
     tar xvf $DATESIGNATURE-deploy.zip
     exit
 EOF
@@ -108,8 +108,8 @@ deployServer() {
   tar tvf $DATESIGNATURE-deploy-server.zip
   scp $DATESIGNATURE-deploy-server.zip $REMOTESHELLUSER@$REMOTEHOST:$REMOTEPROD/$DATESIGNATURE-deploy-server.zip
   ssh -x "$REMOTESHELLUSER@$REMOTEHOST" <<-EOF
-    ls -l ~/BAB/baboulebook/*.zip
-    cd ~/BAB/baboulebook
+    ls -l ~/YOURPROJECT/template/*.zip
+    cd ~/YOURPROJECT/template
     tar xvf $DATESIGNATURE-deploy-server.zip
     exit
 EOF
@@ -120,8 +120,8 @@ deployClient() {
   tar tvf $DATESIGNATURE-deploy-client.zip
   scp $DATESIGNATURE-deploy-client.zip $REMOTESHELLUSER@$REMOTEHOST:$REMOTEPROD/$DATESIGNATURE-deploy-client.zip
   ssh -x "$REMOTESHELLUSER@$REMOTEHOST" <<-EOF
-    ls -l ~/BAB/baboulebook/*.zip
-    cd ~/BAB/baboulebook
+    ls -l ~/YOURPROJECT/template/*.zip
+    cd ~/YOURPROJECT/template
     tar xvf $DATESIGNATURE-deploy-client.zip
     exit
 EOF
